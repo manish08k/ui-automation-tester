@@ -1,0 +1,20 @@
+{
+  "name": "highh-ui-tester",
+  "version": "1.0.0",
+  "description": "Playwright test suite with AI-assisted self-healing locators",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "@types/node": "^22.15.3"
+  },
+  "dependencies": {
+    "openai": "^4.96.2",
+    "dotenv": "^16.4.5"
+  }
+}
